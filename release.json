@@ -1,5 +1,5 @@
 {
-  "version": "0ddb8a28be271d413ea374e1917c3d3dd9d8825b",
+  "version": "685a2a9a8f00bfd98cefc6f51ee0914262363e9c",
   "files": {
     "about-master.css": "cfdbeb74f496cfc403b2620566f835942415d11eaec6282d7c3019d1aaf0c7e4",
     "about-pass.css": "0a6e20300ca58d3a1343053ac37cfb162aebaee8319bd0afca856402ea30d4ed",
@@ -46,8 +46,6 @@
     "assets/archive/taste-15.webp": "79d4d7ed53a15a5fd2ad8222a4d366b42589eb3cfe80d15669a9e7fa635a0b58",
     "assets/archive/taste-16-thumb.webp": "ed84009fbc3a1534c34fb7d1f6d4e6e86e5a70678762d0b009a03c49c316b78c",
     "assets/archive/taste-16.webp": "e5d94038432d7d9fc13233db964052d1791e1c93e46297654d39732480cce850",
-    "assets/archive/type-01-thumb.webp": "3fe6da7fe7784449872eea4aac7b01060ed872367562c5158b58fbb8a720d016",
-    "assets/archive/type-01.webp": "5220834f9354a49d13e94152e3554de534c646b42e7c4170f5a7ba4e71362482",
     "assets/explore-tab.svg": "3163ad8a9541a48b3b45a32a23e672926ab4ad52c91aa5be011d8593da83fff1",
     "assets/favicon.svg": "8f6161381c6fb4ed5e472cdf6500d595b81635fd8e55a57210eca2c348a78d20",
     "assets/glass-enter.png": "5130c6c27cc69b58ba96576799cc4dccc03344d78e5c9cd7efc856775c5b6542",
@@ -121,6 +119,7 @@
     "assets/mist/editorial/type-reveal.webp": "4f970bd9e95bf0afb7b11d951f5fc29e805e392990dfb4d901c493fb8ca42ef4",
     "assets/mist/editorial/type-showcase.webp": "23b45df8d8a3dd97652f7f38d54e21b02ed3ae187f7abf769bd35c108341ad4f",
     "assets/mist/editorial/type-summon.webp": "f1b62b134310a1b439b6a3dc78455d58a61872a5d4d7afaa79916e32846529e3",
+    "assets/mist/editorial/wordmark-mobile.webp": "6625f0eecf29db7dde23fd02c9e3fa55cf384b64f0d6c74ac63e302080707fd0",
     "assets/mist/editorial/wordmark.css": "c3c7f36b35252fd2afa52ad3b6cb2d8c4c0b980a20fc3ae01f44dc7610bd7848",
     "assets/mist/editorial/wordmark.webp": "77b2b413d965ccfe653777bfc4103629f6417854e3df6744ec5a030217ee2397",
     "assets/mist/interfaces.webp": "4fb829b3815dbf0ba21569fb300bd3d7c35121b4b706ae3323bfdd33f2eb8b80",
@@ -164,15 +163,15 @@
     "edition.js": "ecab59de20eb2032ef4ee0d57269928612c0ed37272e40da53696769f4be77a6",
     "folio-preview.css": "976c97939548498ee211044d205e29e34d240e7866977262a06f4378f7dbd2d3",
     "folio-preview.js": "f3e0277d8e910be6979e8fd7c0af8caf637d9fcda6cbf7215f6c6ffe015f31a7",
-    "index.html": "d17c804a92b64b3bdf6d27a2cc1199eb7a5a285f7b0613812883eafeb92ec00b",
+    "index.html": "74b31b9494b0f48d055b4813851474eda91890b19c49e30d0165d407f8ef1702",
     "lem-master.css": "364dfbff4cd041570be9fcafc5784d62db01e026941f0176b11705ee4548e4a8",
     "lem-pass.css": "22ddb2f2b8d3273a4ebede8cf614dba7779b565888fb865b6a3bab805ddfaf29",
     "lemuen-feature.css": "0a091de5176614b9002cd8965e37784601ab0719ec15a135cefbb0a286413595",
     "mist-feature.css": "ab5222d5a9267f7fba46f24e18f6029bc7da8323b0725d4b39b3ebbfdf51113d",
     "mist-pass.css": "c88acdfce31ed0b7559b2db533802c5fe65ec08e591a2606bbd5778dfe4446b7",
     "mist-reader.js": "ce46e0c7abbb2a4c4e317512f0a322c4f5243a848f27091a50f49763f284e483",
-    "mobile.css": "ad6631653a5744e89405f3a055ffe5093b94659f5b1d708d0a10f5990ef937d4",
-    "page-turn.css": "83adda8756eb9b18d0655f86eec870f9eb22ee1c405c7075ebd93f0869ef0395",
+    "mobile.css": "0aa4e559b33136f5d0180837ff71eaf19fbd33cfc22185f61f54aa925a2e926c",
+    "page-turn.css": "f2bdb6308c874190e9018397cc432d7fbb34a462f4d0b10962c644a3d4471f98",
     "page-turn.js": "b1d1bc265884498ae6e061f0725b8f51024b3697864b7946412efa087fb06719",
     "portfolio-reader.css": "6e834036c6e221aaa355b8b2973621c00fb869c03db34cc0db331963f3334585",
     "projects/collection.css": "1ab7abf2da7cafc297bd3f9e5e33f23e2502121cb3d00240f1d7a4a79917b212",
@@ -240,7 +239,7 @@
     "projects/mist-echoes/style.css": "e9b5b91b3741531e0083eb224e5c0055bac698d7dc952f669a17cff13b6e29fa",
     "projects/motion/index.html": "a65189807cdd8b4a1c60bfea4c29fd28f49bdd5bd9bb487521ec869e100c41f2",
     "projects/service/index.html": "c632ca3cfa77a519deae405a189b042e19175a2fd2e3058364339332d3ee0d2c",
-    "projects/visual/index.html": "c6a6e5ca690ef99fb84bf484e3559ea40f2c64fe65c7cadfb6cea52ca4bbc32f",
+    "projects/visual/index.html": "a616c67ad9fd7ad62312506b120f7a14d22cb4ceccef997aa8ac0ae2d57ad224",
     "styles.css": "b0fdb759cacfb29f0da1f5fd065165dffa3e297ac427a990bf31550420bdc7c5"
   }
 }
