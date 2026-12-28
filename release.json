@@ -1,5 +1,5 @@
 {
-  "version": "279016da64d85fd7f67c38b66cb83c4b1c736f12",
+  "version": "0ddb8a28be271d413ea374e1917c3d3dd9d8825b",
   "files": {
     "about-master.css": "cfdbeb74f496cfc403b2620566f835942415d11eaec6282d7c3019d1aaf0c7e4",
     "about-pass.css": "0a6e20300ca58d3a1343053ac37cfb162aebaee8319bd0afca856402ea30d4ed",
@@ -164,7 +164,7 @@
     "edition.js": "ecab59de20eb2032ef4ee0d57269928612c0ed37272e40da53696769f4be77a6",
     "folio-preview.css": "976c97939548498ee211044d205e29e34d240e7866977262a06f4378f7dbd2d3",
     "folio-preview.js": "f3e0277d8e910be6979e8fd7c0af8caf637d9fcda6cbf7215f6c6ffe015f31a7",
-    "index.html": "4961ca5d087c3bbb9203748db131311b791e9a8159a520ed8ec161bea35078b2",
+    "index.html": "d17c804a92b64b3bdf6d27a2cc1199eb7a5a285f7b0613812883eafeb92ec00b",
     "lem-master.css": "364dfbff4cd041570be9fcafc5784d62db01e026941f0176b11705ee4548e4a8",
     "lem-pass.css": "22ddb2f2b8d3273a4ebede8cf614dba7779b565888fb865b6a3bab805ddfaf29",
     "lemuen-feature.css": "0a091de5176614b9002cd8965e37784601ab0719ec15a135cefbb0a286413595",
@@ -172,7 +172,7 @@
     "mist-pass.css": "c88acdfce31ed0b7559b2db533802c5fe65ec08e591a2606bbd5778dfe4446b7",
     "mist-reader.js": "ce46e0c7abbb2a4c4e317512f0a322c4f5243a848f27091a50f49763f284e483",
     "mobile.css": "ad6631653a5744e89405f3a055ffe5093b94659f5b1d708d0a10f5990ef937d4",
-    "page-turn.css": "796503be722c271763cb005e2e647e26e7f91157eb2b14a3a094203224bc8830",
+    "page-turn.css": "83adda8756eb9b18d0655f86eec870f9eb22ee1c405c7075ebd93f0869ef0395",
     "page-turn.js": "b1d1bc265884498ae6e061f0725b8f51024b3697864b7946412efa087fb06719",
     "portfolio-reader.css": "6e834036c6e221aaa355b8b2973621c00fb869c03db34cc0db331963f3334585",
     "projects/collection.css": "1ab7abf2da7cafc297bd3f9e5e33f23e2502121cb3d00240f1d7a4a79917b212",
