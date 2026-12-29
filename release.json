@@ -1,5 +1,5 @@
 {
-  "version": "534b9b6f677260ae31448cf4b5bb9dbe9b645231",
+  "version": "460b84486125441cf9e62aa88ad081a12835361a",
   "files": {
     "about-master.css": "cfdbeb74f496cfc403b2620566f835942415d11eaec6282d7c3019d1aaf0c7e4",
     "about-pass.css": "0a6e20300ca58d3a1343053ac37cfb162aebaee8319bd0afca856402ea30d4ed",
@@ -28,6 +28,7 @@
     "assets/archive/savor-06.webp": "4ba857f5ae56169b024964364d0dc1bcc76b84d8c9c3cd0bfaa97f24bc616710",
     "assets/explore-tab.svg": "3163ad8a9541a48b3b45a32a23e672926ab4ad52c91aa5be011d8593da83fff1",
     "assets/favicon.svg": "8f6161381c6fb4ed5e472cdf6500d595b81635fd8e55a57210eca2c348a78d20",
+    "assets/glass-enter-mask.svg": "a8ca3093b914067706b9061b3e44d0aa434be75068c9334c587c02acf77fc904",
     "assets/glass-enter.png": "5130c6c27cc69b58ba96576799cc4dccc03344d78e5c9cd7efc856775c5b6542",
     "assets/knit/03-thumb.webp": "33ca28b96c844a47e7b9cbee92ee9e8571b65890d8eb61e178c94436efacb08a",
     "assets/knit/03.webp": "6d2f9679f4d456e0dd18d16ccfa722296311a007f0ba167633d92b5127137a01",
@@ -143,7 +144,7 @@
     "edition.js": "ecab59de20eb2032ef4ee0d57269928612c0ed37272e40da53696769f4be77a6",
     "folio-preview.css": "976c97939548498ee211044d205e29e34d240e7866977262a06f4378f7dbd2d3",
     "folio-preview.js": "f3e0277d8e910be6979e8fd7c0af8caf637d9fcda6cbf7215f6c6ffe015f31a7",
-    "index.html": "dbefb6785e942630c57b9fae9cd790857fcb55baac2e9d1ce0756224fb165c83",
+    "index.html": "f699b5529eca9ac32bebdadfbf5ea3aa71298f40daadf4f14df4861f8451b4fe",
     "knit-reader.js": "dc25619511a351ed033e02d443c23031168641b5e65c43cb7fe8d63c3647fd5a",
     "lem-master.css": "364dfbff4cd041570be9fcafc5784d62db01e026941f0176b11705ee4548e4a8",
     "lem-pass.css": "22ddb2f2b8d3273a4ebede8cf614dba7779b565888fb865b6a3bab805ddfaf29",
@@ -221,6 +222,6 @@
     "projects/motion/index.html": "a65189807cdd8b4a1c60bfea4c29fd28f49bdd5bd9bb487521ec869e100c41f2",
     "projects/service/index.html": "d9605397e626c6d40b12646b6a7f85a0039c0d7cc74ec0eab06cdaa21d39eefd",
     "projects/visual/index.html": "a616c67ad9fd7ad62312506b120f7a14d22cb4ceccef997aa8ac0ae2d57ad224",
-    "styles.css": "b0fdb759cacfb29f0da1f5fd065165dffa3e297ac427a990bf31550420bdc7c5"
+    "styles.css": "49f9949b472d2a80c0e168c12d7584e6bfbf4c94f745c950f930de57dfd5c53f"
   }
 }
