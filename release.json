@@ -1,5 +1,5 @@
 {
-  "version": "6cb3bb37a65cdccda6318efcb857de3644e5ea3a",
+  "version": "7facf69a37e3ed17224d8f6971973cb9df06931b",
   "files": {
     "about-master.css": "cfdbeb74f496cfc403b2620566f835942415d11eaec6282d7c3019d1aaf0c7e4",
     "about-pass.css": "0a6e20300ca58d3a1343053ac37cfb162aebaee8319bd0afca856402ea30d4ed",
@@ -144,7 +144,7 @@
     "edition.js": "ecab59de20eb2032ef4ee0d57269928612c0ed37272e40da53696769f4be77a6",
     "folio-preview.css": "976c97939548498ee211044d205e29e34d240e7866977262a06f4378f7dbd2d3",
     "folio-preview.js": "f3e0277d8e910be6979e8fd7c0af8caf637d9fcda6cbf7215f6c6ffe015f31a7",
-    "index.html": "45f83a8e116f847edb15bdad4c67a3082972b7d0a617573b5556432a91369c62",
+    "index.html": "48d6f157ba13f27c134a88de202a0cbb85e89d1124937393807cea896e99a0cd",
     "knit-reader.js": "dc25619511a351ed033e02d443c23031168641b5e65c43cb7fe8d63c3647fd5a",
     "lem-master.css": "364dfbff4cd041570be9fcafc5784d62db01e026941f0176b11705ee4548e4a8",
     "lem-pass.css": "22ddb2f2b8d3273a4ebede8cf614dba7779b565888fb865b6a3bab805ddfaf29",
@@ -222,6 +222,6 @@
     "projects/motion/index.html": "a65189807cdd8b4a1c60bfea4c29fd28f49bdd5bd9bb487521ec869e100c41f2",
     "projects/service/index.html": "d9605397e626c6d40b12646b6a7f85a0039c0d7cc74ec0eab06cdaa21d39eefd",
     "projects/visual/index.html": "a616c67ad9fd7ad62312506b120f7a14d22cb4ceccef997aa8ac0ae2d57ad224",
-    "styles.css": "222ea389120cf43b8a2e2c8ac518513b227bcf749bb33e6fa504a38f278cf6e7"
+    "styles.css": "e289a72bdfb6988b5ff2f6cb82d9c5a71e493d1a71d45cb4fc4df32290f34bbb"
   }
 }
