@@ -1,5 +1,5 @@
 {
-  "version": "838d41760b84be91afd13827b5a5739ac6337b82",
+  "version": "bd98b8a0ad1f335c63f7d63aa818501e2ccca811",
   "files": {
     "about-master.css": "cfdbeb74f496cfc403b2620566f835942415d11eaec6282d7c3019d1aaf0c7e4",
     "about-pass.css": "0a6e20300ca58d3a1343053ac37cfb162aebaee8319bd0afca856402ea30d4ed",
@@ -150,8 +150,8 @@
     "edition.css": "02be851a052aa0abf90dff3e81c944d0fb576e0157f61bca52f708eee528162c",
     "edition.js": "ecab59de20eb2032ef4ee0d57269928612c0ed37272e40da53696769f4be77a6",
     "folio-preview.css": "976c97939548498ee211044d205e29e34d240e7866977262a06f4378f7dbd2d3",
-    "folio-preview.js": "9f506441c8be8bf61b0cc22eef14a7ca133a38c0090f89a8965afdcaa3309511",
-    "index.html": "c108855e2d06e5ab7701793ecebb36c61c2039d43f2cf207f1075f4d21fc243f",
+    "folio-preview.js": "05f7dd00f00a5cb27ef88da27d9143714b6c8f3ef2267ac5533e32a8739cd789",
+    "index.html": "9c8cc39c8ba493df73b3f1d78f79e6df69d2f1548896c82341b33401593f3d67",
     "knit-reader.js": "dc25619511a351ed033e02d443c23031168641b5e65c43cb7fe8d63c3647fd5a",
     "lem-master.css": "497d5aac2bb2c92de03d5f8e4ece651034c380ee1df41068e561e9e6fdc1c6a1",
     "lem-pass.css": "22ddb2f2b8d3273a4ebede8cf614dba7779b565888fb865b6a3bab805ddfaf29",
@@ -184,6 +184,9 @@
     "projects/lemuen/assets/login-1228-light-thumb.webp": "2a7c0e7f790095f19e80cf7fca2694c6048b179ee0a821081a31db205429cadb",
     "projects/lemuen/assets/login-1228-light.png": "2bc0431e9a3ba932d4dda7a7a1ec59b28c008204c21b0351674171e549e2fec7",
     "projects/lemuen/assets/login-1228-light.webp": "497a03fb21538fac0f5e8c031b02300373f564b78e43f232d0052df3890b65c4",
+    "projects/lemuen/assets/login-1230-sky-thumb.webp": "b5ecdde4f6cfcab7f20d71ea58e56558b7c5f9b1afbfa167f7d6ae54d55043a9",
+    "projects/lemuen/assets/login-1230-sky.png": "0a71ab74cb472f13af7d6da392c357767c2e7b5f30a363394b5459ab4cc1040e",
+    "projects/lemuen/assets/login-1230-sky.webp": "41a6fc07c32ba919d0955da2d1d75d6a442941ae03a452e5026eb94f0ad49f5c",
     "projects/lemuen/assets/monthly-1227-fast.webp": "9b2623772bfe8f2a73b98688371123ea8ebbe92eff1c10310d942d1a4522faa5",
     "projects/lemuen/assets/monthly-1227-thumb.webp": "7bb75d90b5ff3959c12e1b6509e7305c988f698965ae0da2ba98768f0293fd8b",
     "projects/lemuen/assets/monthly-1227.png": "1e0f3f83ad4f19ea2fd53117ce582ba26a396c63dce77d936aa54c6899ea0404",
