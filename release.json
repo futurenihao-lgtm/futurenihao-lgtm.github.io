@@ -1,5 +1,5 @@
 {
-  "version": "bd98b8a0ad1f335c63f7d63aa818501e2ccca811",
+  "version": "09e6ebeea035bdc197d2761de0111b244ff04784",
   "files": {
     "about-master.css": "cfdbeb74f496cfc403b2620566f835942415d11eaec6282d7c3019d1aaf0c7e4",
     "about-pass.css": "0a6e20300ca58d3a1343053ac37cfb162aebaee8319bd0afca856402ea30d4ed",
@@ -76,8 +76,10 @@
     "assets/mist-cursor.svg": "674527473d419d16d474df6a5eb2ea0d38ce1ebed5b0fde3b581baa8c1bf4630",
     "assets/mist/controls.webp": "a9edc2845e3f8a77d1db4c4f3ea407ed917af677a75c7e7a1628abac852cb9cd",
     "assets/mist/cover.webp": "94c520faefd65305836d8101c5c9776de001da8497340b7c82d98b5f6f90f578",
+    "assets/mist/design-system/components-controls-clean.webp": "28032ce2e90eccddbf7d3469955766891bd3802f00bce86a7411db876d5c2890",
     "assets/mist/design-system/components-controls.webp": "e08608cec1b38388e6826ccd87a359b901260c05b7f1f1565cba01abbfe97057",
     "assets/mist/design-system/components-dock.webp": "a404e3b547a2226bb25236486b89183574e8ccd8b76ff8478f128e48c8f58197",
+    "assets/mist/design-system/components-items-clean.webp": "96e7e3e338baaf14037e76f1c0cbccf92ff2b40feea77e8d7daa0612d8acb760",
     "assets/mist/design-system/components-items.webp": "f5cb4eefab211ecc3ed637ba4e0910b40401916bbd825376980b5f46cf6a7d5f",
     "assets/mist/design-system/components-menu.webp": "b9277b11247164191ecc93c9802e6ba2f35e59d47c409fa1e70e1f39ecad640b",
     "assets/mist/design-system/components-navigation.webp": "ccacb590c5051e216a9f1d81a360f7a464a77c4dec8ce58d43679e717588ee1e",
@@ -151,7 +153,7 @@
     "edition.js": "ecab59de20eb2032ef4ee0d57269928612c0ed37272e40da53696769f4be77a6",
     "folio-preview.css": "976c97939548498ee211044d205e29e34d240e7866977262a06f4378f7dbd2d3",
     "folio-preview.js": "05f7dd00f00a5cb27ef88da27d9143714b6c8f3ef2267ac5533e32a8739cd789",
-    "index.html": "9c8cc39c8ba493df73b3f1d78f79e6df69d2f1548896c82341b33401593f3d67",
+    "index.html": "ae77fc74dfa77c0ca10907b8eddc9bdbe52d3505338582f560c896cc44da8ded",
     "knit-reader.js": "dc25619511a351ed033e02d443c23031168641b5e65c43cb7fe8d63c3647fd5a",
     "lem-master.css": "497d5aac2bb2c92de03d5f8e4ece651034c380ee1df41068e561e9e6fdc1c6a1",
     "lem-pass.css": "22ddb2f2b8d3273a4ebede8cf614dba7779b565888fb865b6a3bab805ddfaf29",
